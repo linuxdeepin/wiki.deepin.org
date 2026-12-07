@@ -2,7 +2,7 @@
 title: Contact the Deepin Officials
 description: How to contact deepin community officials
 published: true
-date: 2026-04-13T06:47:47.885Z
+date: 2026-12-07T06:24:06.192Z
 tags: contact deepin
 editor: markdown
 dateCreated: 2024-05-31T01:45:15.022Z
@@ -20,7 +20,7 @@ dateCreated: 2024-05-31T01:45:15.022Z
 
 ### Global social media:
 
-- Twitter: [@linux_deepin](https://twitter.com/linux_deepin/)
+- X(Former Twitter): [@deepin_linuxos](https://x.com/deepin_linuxos)
 - Reddit: [/r/deepin](https://www.reddit.com/r/deepin/)
 - Discord: [Click here to join](https://discord.gg/xjjkcp6H2P)
 - Facebook: [Click here to join](https://www.facebook.com/groups/mydeepinlinux)
