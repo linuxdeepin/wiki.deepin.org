@@ -2,7 +2,7 @@
 title: Deepin_Community
 description: 
 published: true
-date: 2026-06-05T06:54:53.178Z
+date: 2026-12-08T05:36:31.981Z
 tags: 
 editor: markdown
 dateCreated: 2022-05-13T08:02:00.793Z
@@ -105,10 +105,8 @@ Currently, the most important activity in the deepin community is the annual DDU
 - Spanish Community: https://deepinenespañol.org/
 - Brazilian Community: https://deepinbrasil.github.io/
 - Turkish Community: https://deepintr.js.org/
-- Russian Community: https://mydeepin.ru/
-- Slovak Community: https://deepin.sk/
-- Ecuador：[https://deepin.lat/](https://deepin.lat/)
-
+- Japan Community: https://www.deepinjapanese.org/
+- Indonesia Community:https://deepin.id/
 ## 5.2 Community Forum
 - Main Forum: https://bbs.deepin.org/
 - Discussion board mainly for developers and foreign users: https://github.com/orgs/linuxdeepin/discussions
@@ -133,6 +131,6 @@ Email: [support@deepin.org](mailto:support@deepin.org)
 [Telegram](https://deepin.org/to/tg)
 [GitHub](https://github.com/linuxdeepin)
 [Facebook](https://www.facebook.com/deepinlinux)
-[X](https://x.com/linux_deepin)
+[X](https://x.com/deepin_linuxos)
 [Reddit](https://www.reddit.com/r/deepin/)
 [Discord](https://discord.gg/xjjkcp6H2P)
