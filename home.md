@@ -2,7 +2,7 @@
 title: deepin Wiki - 深度百科
 description: deepin（深度）系统以及社区的简短介绍
 published: true
-date: 2026-12-08T05:29:51.122Z
+date: 2026-12-08T05:33:00.948Z
 tags: deepin历史, deepin社区, deepin系统, deepin组织结构, deepin贡献
 editor: markdown
 dateCreated: 2022-06-08T09:01:18.650Z
@@ -174,7 +174,8 @@ wyz144344
 - 西班牙社区：[https://deepinenespañol.org/](https://deepinenespañol.org/)
 - 巴西社区：[https://deepinbrasil.github.io/](https://deepinbrasil.github.io/)
 - 土耳其社区：[https://deepintr.js.org/](https://deepintr.js.org/)
-- 日本社区：https://www.deepinjapanese.org/
+- 日本社区：[https://www.deepinjapanese.org/](https://www.deepinjapanese.org/)
+- 印度尼西亚：[https://deepin.id/](https://deepin.id/)
 
 ## 6.2 社区论坛
 - 主论坛： [https://bbs.deepin.org/](https://bbs.deepin.org/)
