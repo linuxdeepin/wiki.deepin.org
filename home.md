@@ -2,7 +2,7 @@
 title: deepin Wiki - 深度百科
 description: deepin（深度）系统以及社区的简短介绍
 published: true
-date: 2026-12-08T05:33:00.948Z
+date: 2026-12-08T05:41:32.932Z
 tags: deepin历史, deepin社区, deepin系统, deepin组织结构, deepin贡献
 editor: markdown
 dateCreated: 2022-06-08T09:01:18.650Z
@@ -31,7 +31,9 @@ deepin社区英文名称：deepin community（以下简称“社区”）是由�
 - 1997年，发起创立了 WHLUG（Wuhan Linux User Group）
 
 ## 1.3 社区荣誉
-deepin（深度）社区自2008年成立以来，共获得国内外奖项 60+，其中包括国际级、国家级、行业级共 51 个，省部级奖项 20+。
+deepin（深度）社区自2008年成立以来，共获得国内外奖项 70+，其中包括国际级、国家级、行业级共 50+，省部级奖项 20+。
+- 2026 小U同学（原名UOS AI）获得“人工智能+软件”尖峰实践案例
+- 2026 开源操作系统年度技术会议(OS2ATC)  最具影响力桌面及服务器操作系统奖
 - 2025 龙蜥社区最佳SIG（DDE SIG）
 - 2025 Gitee 最有价值开源项目(GVP) - deepin IDE
 - 2025 第二届“金灵光杯”中国互联网创新大赛 信创赛道  三等奖
