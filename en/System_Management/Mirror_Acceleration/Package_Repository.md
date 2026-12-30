@@ -2,7 +2,7 @@
 title: Package Repository
 description: 
 published: true
-date: 2026-11-04T08:53:07.494Z
+date: 2026-12-30T05:57:11.046Z
 tags: 
 editor: markdown
 dateCreated: 2026-09-29T09:47:46.701Z
@@ -17,9 +17,9 @@ dateCreated: 2026-09-29T09:47:46.701Z
 
 [https://community-packages.deepin.com/deepin/](https://community-packages.deepin.com/deepin/)
 
-The official deepin 25 repository. The source line is `deb https://community-packages.deepin.com/deepin/beige/ crimson main commercial community`.
+The official deepin 27 repository (same crimson suite as deepin 25). The source line is `deb https://community-packages.deepin.com/deepin/beige/ crimson main commercial community`.
 
-## How to switch the deepin 25 mirror source
+## How to switch the deepin 27 mirror source
 
 Right after a new version is released, everyone updating at once congests the official repository and downloads slow down. If you are in a hurry, temporarily switch to one of the community mirrors below — it usually speeds things up noticeably.
 
@@ -39,28 +39,14 @@ The three lines above are examples only. Any mirror in the table below works jus
 3. **Save and exit:** press `Ctrl+O` to write, Enter to confirm, then `Ctrl+X` to quit.
 4. **Refresh:** run `sudo apt update` to apply the new source, then update as usual.
 
-## Community Package Repository (deepin 25)
+## Community Package Repository (deepin 27)
 
-Sincerely thank the following universities, open-source communities and companies for providing deepin with mirror services! Every address below points at the repository root `…/deepin/beige/`, tested against the **crimson** (deepin 25) release.
+Sincerely thank the following universities, open-source communities and companies for providing deepin with mirror services! Every address below points at the repository root `…/deepin/beige/`, tested against the **crimson** (deepin 25 / 27, same crimson suite) release.
 
 Mirrors are listed alphabetically by country/region, with mirrors in China listed last and sorted by name. Pick a mirror close to you for the best speed.
 
 <table>
   <tbody>
-    <tr>
-      <td><img src="https://www.deepin.org.cn/wp-content/uploads/2026/09/australia-e1790671505139.png" alt="logo"> Australia</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>AARNet</td>
-      <td><a href="http://mirror.aarnet.edu.au/deepin/beige/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="https://mirror.aarnet.edu.au/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
-      <td></td>
-    </tr>
     <tr>
       <td><img src="https://www.deepin.org/wp-content/uploads/2026/09/bangladesh-e1790671519486.png" alt="logo"> Bangladesh</td>
       <td></td>
@@ -258,23 +244,9 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>RIKEN</td>
-      <td><a href="http://ftp.riken.go.jp/Linux/deepin/beige/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
       <td><img src="https://www.deepin.org/wp-content/uploads/flag/1473232015Holland.jpg" alt="logo"> Netherlands</td>
       <td></td>
       <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>NLUUG</td>
-      <td><a href="http://ftp.nluug.nl/os/Linux/distr/deepin/beige/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="ftp://ftp.nluug.nl/pub/os/Linux/distr/deepin/beige/" target="_blank" rel="noopener noreferrer">ftp</a></td>
       <td></td>
       <td></td>
     </tr>
@@ -496,6 +468,13 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
+      <td>Nanjing Tech University</td>
+      <td><a href="http://mirrors.njtech.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.njtech.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
       <td>Nanyang Institute of Technology</td>
       <td><a href="https://mirror.nyist.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
@@ -524,9 +503,9 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>ShanghaiTech University</td>
-      <td><a href="https://mirrors.shanghaitech.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
+      <td>Shanghai Jiao Tong University (SJTUG)</td>
+      <td><a href="http://mirrors.sjtug.sjtu.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.sjtug.sjtu.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
       <td></td>
     </tr>
@@ -561,17 +540,16 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
   </tbody>
 </table>
 
-
 ## How to provide a mirror
 
-| Repository | Sync Command                                                 | Disk Space    |
-| ---------- | ------------------------------------------------------------ | ------------- |
-| Packages   | rsync -av --delete-after rsync.deepin.com::deepin/ /var/www/deepin/ | 600GB or more |
+| Repository | Sync Command | Disk Space |
+| --- | --- | --- |
+| Packages | rsync -av --delete-after rsync.deepin.com::deepin/ /var/www/deepin/ | 600GB or more |
 | ISO Images | rsync -av --delete-after rsync.deepin.com::releases/ /var/www/deepin-cd/ | 120GB or more |
 
 **Notes:**
 
-* Every mirror on this page was re-verified on November 4, 2026; unreachable mirrors, expired domains and mirrors that no longer carry deepin images have been removed.
+* Every mirror on this page was re-verified on December 30, 2026; unreachable mirrors, expired domains and mirrors that no longer carry deepin images have been removed.
 * Some mirrors have directory indexing disabled (a browser request returns 403), but their repositories and ISO files are still downloadable and work fine with apt.
 * Every mirror above was verified to serve the `crimson` repository metadata (`Release` or `InRelease`); a few publish only `InRelease`.
 * "CERNET Open Source Mirror" is a dispatcher: requests are redirected to the nearest member mirror on the education network (for example Sun Yat-sen University or Shandong University).
