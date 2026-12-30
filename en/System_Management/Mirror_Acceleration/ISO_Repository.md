@@ -2,7 +2,7 @@
 title: ISO Repository
 description: 
 published: true
-date: 2026-11-04T08:10:47.302Z
+date: 2026-12-30T05:47:56.405Z
 tags: 
 editor: markdown
 dateCreated: 2026-09-29T09:41:20.792Z
@@ -17,30 +17,18 @@ dateCreated: 2026-09-29T09:41:20.792Z
 
 [https://cdimage.deepin.com/releases/](https://cdimage.deepin.com/releases/)
 
-The official release repository, carrying deepin 25 and older installation images. Recommended.
+The official release repository, carrying deepin 27 and older installation images. Recommended.
 
 ## Community ISO Repository
 
-Sincerely thank the following universities, open-source communities and companies for providing deepin with mirror services! Every mirror below was tested and provides deepin 25 installation images.
+Sincerely thank the following universities, open-source communities and companies for providing deepin with mirror services! Every mirror below was tested and serves deepin installation images (deepin 27.0.0 was just released — some mirrors are still syncing, others still serve 25.x).
 
 Mirrors are listed alphabetically by country/region, with mirrors in China listed last and sorted by name. Pick a mirror close to you for the best download speed.
 
+Mirrors marked <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span> already carry deepin 27.0.0 — prefer them for download load balancing. The others still serve 25.x (27 was just released and mirrors are still syncing).
+
 <table>
   <tbody>
-    <tr>
-      <td><img src="https://www.deepin.org/wp-content/uploads/2026/09/australia-e1790671505139.png" alt="logo"> Australia</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>AARNet</td>
-      <td><a href="http://mirror.aarnet.edu.au/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="https://mirror.aarnet.edu.au/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
-      <td></td>
-    </tr>
     <tr>
       <td><img src="https://www.deepin.org/wp-content/uploads/flag/1473231840Brazil.jpg" alt="logo"> Brazil</td>
       <td></td>
@@ -49,7 +37,7 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>Federal University of Parana (UFPR)</td>
+      <td>Federal University of Parana (UFPR) <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://deepin.c3sl.ufpr.br/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://deepin.c3sl.ufpr.br/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
@@ -63,7 +51,7 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>UNICAMP (Universidade Estadual de Campinas)</td>
+      <td>UNICAMP (Universidade Estadual de Campinas) <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://mirrors.ic.unicamp.br/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://mirrors.ic.unicamp.br/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
@@ -77,14 +65,14 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>IPACCT</td>
+      <td>IPACCT <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://deepin.ipacct.com/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="ftp://deepin.ipacct.com/deepin-cd/" target="_blank" rel="noopener noreferrer">ftp</a></td>
       <td></td>
       <td></td>
     </tr>
     <tr>
-      <td>Netix Ltd</td>
+      <td>Netix Ltd <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://mirrors.netix.net/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://mirrors.netix.net/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td><a href="ftp://mirrors.netix.net/deepin-cd/" target="_blank" rel="noopener noreferrer">ftp</a></td>
@@ -140,14 +128,14 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>Alpix</td>
+      <td>Alpix <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://mirror.alpix.eu/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://mirror.alpix.eu/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
       <td></td>
     </tr>
     <tr>
-      <td>FAU Erlangen-Nürnberg</td>
+      <td>FAU Erlangen-Nürnberg <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://ftp.fau.de/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://ftp.fau.de/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
@@ -161,7 +149,7 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>University of Erlangen-Nürnberg</td>
+      <td>University of Erlangen-Nürnberg <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://ftp.uni-erlangen.de/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td></td>
       <td></td>
@@ -196,13 +184,6 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>RIKEN</td>
-      <td><a href="http://ftp.riken.go.jp/Linux/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
       <td>Tsukuba WIDE Public Mirror service</td>
       <td><a href="http://ftp.tsukuba.wide.ad.jp/Linux/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td></td>
@@ -217,14 +198,7 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>NLUUG</td>
-      <td><a href="http://ftp.nluug.nl/os/Linux/distr/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="ftp://ftp.nluug.nl/pub/os/Linux/distr/deepin-cd/" target="_blank" rel="noopener noreferrer">ftp</a></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Studenten Net Twente</td>
+      <td>Studenten Net Twente <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://ftp.snt.utwente.nl/pub/os/linux/deepin-cd" target="_blank" rel="noopener noreferrer">http</a></td>
       <td></td>
       <td></td>
@@ -294,7 +268,7 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>IP-Connect</td>
+      <td>IP-Connect <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://deepin-cd.ip-connect.vn.ua/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://deepin-cd.ip-connect.vn.ua/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td><a href="ftp://deepin.ip-connect.vn.ua/mirror/deepin/" target="_blank" rel="noopener noreferrer">ftp</a></td>
@@ -322,7 +296,7 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>Princeton University</td>
+      <td>Princeton University <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://mirror.math.princeton.edu/pub/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td></td>
       <td></td>
@@ -350,22 +324,8 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>CERNET Open Source Mirror</td>
-      <td><a href="https://mirrors.cernet.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
       <td>Chongqing University of Posts and Telecommunications</td>
       <td><a href="https://mirrors.cqupt.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>HERNET (Henan Education Network)</td>
-      <td><a href="https://mirrors.ha.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
       <td></td>
       <td></td>
@@ -374,6 +334,13 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td>Harbin Institute of Technology</td>
       <td><a href="http://mirrors.hit.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://mirrors.hit.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>HERNET (Henan Education Network)</td>
+      <td><a href="https://mirrors.ha.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
       <td></td>
       <td></td>
     </tr>
@@ -388,6 +355,13 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td>Huazhong University of Science and Technology</td>
       <td><a href="http://mirrors.hust.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://mirrors.hust.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>CERNET Open Source Mirror</td>
+      <td><a href="https://mirrors.cernet.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
       <td></td>
       <td></td>
     </tr>
@@ -413,6 +387,13 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
+      <td>Nanjing Tech University</td>
+      <td><a href="http://mirrors.njtech.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.njtech.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
       <td>Nanyang Institute of Technology</td>
       <td><a href="https://mirror.nyist.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
@@ -420,43 +401,8 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>Netease</td>
-      <td><a href="http://mirrors.163.com/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="https://mirrors.163.com/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Qilu University of Technology</td>
+      <td>Qilu University of Technology <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="https://mirrors.qlu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Shanghai Jiao Tong University</td>
-      <td><a href="http://ftp.sjtu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="https://mirror.sjtu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td><a href="ftp://ftp.sjtu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">ftp</a></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>ShanghaiTech University</td>
-      <td><a href="https://mirrors.shanghaitech.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Sohu.com</td>
-      <td><a href="http://mirrors.sohu.com/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="https://mirrors.sohu.com/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Sun Yat-sen University</td>
-      <td><a href="https://mirror.sysu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
       <td></td>
       <td></td>
@@ -469,9 +415,30 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td></td>
     </tr>
     <tr>
-      <td>University of Science and Technology of China</td>
-      <td><a href="http://mirrors.ustc.edu.cn/deepin-cd/releases/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="https://mirrors.ustc.edu.cn/deepin-cd/releases/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td>Shanghai Jiao Tong University</td>
+      <td><a href="http://ftp.sjtu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirror.sjtu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td><a href="ftp://ftp.sjtu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">ftp</a></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Shanghai Jiao Tong University (SJTUG)</td>
+      <td><a href="http://mirrors.sjtug.sjtu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.sjtug.sjtu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Sohu.com</td>
+      <td><a href="http://mirrors.sohu.com/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.sohu.com/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Netease</td>
+      <td><a href="http://mirrors.163.com/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.163.com/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
       <td></td>
     </tr>
@@ -479,6 +446,20 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
       <td>Zhejiang University</td>
       <td><a href="http://mirrors.zju.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://mirrors.zju.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>University of Science and Technology of China</td>
+      <td><a href="http://mirrors.ustc.edu.cn/deepin-cd/releases/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.ustc.edu.cn/deepin-cd/releases/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Sun Yat-sen University</td>
+      <td><a href="https://mirror.sysu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
       <td></td>
       <td></td>
     </tr>
@@ -494,7 +475,7 @@ Mirrors are listed alphabetically by country/region, with mirrors in China liste
 
 **Notes:**
 
-* Every mirror on this page was re-verified on November 4, 2026; unreachable mirrors, expired domains and mirrors that no longer carry deepin images have been removed.
+* Every mirror on this page was re-verified on December 30, 2026; unreachable mirrors, expired domains and mirrors that no longer carry deepin images have been removed.
 * Some mirrors have directory indexing disabled (a browser request returns 403), but their repositories and ISO files are still downloadable and work fine with apt.
 * Every mirror above was verified to serve the `crimson` repository metadata (`Release` or `InRelease`); a few publish only `InRelease`.
 * "CERNET Open Source Mirror" is a dispatcher: requests are redirected to the nearest member mirror on the education network (for example Sun Yat-sen University or Shandong University).
