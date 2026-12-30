@@ -2,7 +2,7 @@
 title: 镜像源
 description: 
 published: true
-date: 2026-11-04T08:05:22.798Z
+date: 2026-12-30T05:41:52.510Z
 tags: 
 editor: markdown
 dateCreated: 2022-05-08T13:15:59.655Z
@@ -17,13 +17,15 @@ dateCreated: 2022-05-08T13:15:59.655Z
 
 [https://cdimage.deepin.com/releases/](https://cdimage.deepin.com/releases/)
 
-官方发布仓库，包含 deepin 25 及历史版本的安装镜像，建议优先使用。
+官方发布仓库，包含 deepin 27 及历史版本的安装镜像，建议优先使用。
 
 ## 社区 ISO 仓库
 
-诚挚感谢以下高校、开源社区和公司为深度操作系统提供镜像服务！下表镜像均已实测可访问，并可下载 deepin 25 安装镜像。
+诚挚感谢以下高校、开源社区和公司为深度操作系统提供镜像服务！下表镜像均已实测可访问，可下载 deepin 安装镜像（deepin 27.0.0 刚发布，部分镜像仍在同步，其余仍提供 25.x 版本）。
 
 国内镜像按名称拼音首字母排序，海外镜像按国家/地区名称首字母排序，您可以选择就近的镜像站以获得更快的下载速度。
+
+带 <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span> 标记的镜像已同步 deepin 27.0.0，可优先用于下载分流；其余镜像目前仍提供 25.x 版本（27 刚发布，正在陆续同步）。
 
 <table>
   <tbody>
@@ -112,6 +114,13 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
+      <td>南京工业大学</td>
+      <td><a href="http://mirrors.njtech.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.njtech.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
       <td>南阳理工学院</td>
       <td><a href="https://mirror.nyist.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
@@ -119,7 +128,7 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>齐鲁工业大学</td>
+      <td>齐鲁工业大学 <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="https://mirrors.qlu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
       <td></td>
@@ -140,9 +149,9 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>上海科技大学</td>
-      <td><a href="https://mirrors.shanghaitech.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
+      <td>上海交通大学 (SJTUG)</td>
+      <td><a href="http://mirrors.sjtug.sjtu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.sjtug.sjtu.edu.cn/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
       <td></td>
     </tr>
@@ -182,20 +191,6 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td><img src="https://www.deepin.org.cn/wp-content/uploads/2026/09/australia-e1790671505139.png" alt="logo"> 澳大利亚</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>AARNet</td>
-      <td><a href="http://mirror.aarnet.edu.au/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="https://mirror.aarnet.edu.au/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
       <td><img src="https://www.deepin.org/wp-content/uploads/flag/1473231840Brazil.jpg" alt="logo"> 巴西</td>
       <td></td>
       <td></td>
@@ -203,7 +198,7 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>Federal University of Parana (UFPR)</td>
+      <td>Federal University of Parana (UFPR) <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://deepin.c3sl.ufpr.br/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://deepin.c3sl.ufpr.br/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
@@ -217,7 +212,7 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>UNICAMP (Universidade Estadual de Campinas)</td>
+      <td>UNICAMP (Universidade Estadual de Campinas) <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://mirrors.ic.unicamp.br/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://mirrors.ic.unicamp.br/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
@@ -231,14 +226,14 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>IPACCT</td>
+      <td>IPACCT <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://deepin.ipacct.com/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="ftp://deepin.ipacct.com/deepin-cd/" target="_blank" rel="noopener noreferrer">ftp</a></td>
       <td></td>
       <td></td>
     </tr>
     <tr>
-      <td>Netix Ltd</td>
+      <td>Netix Ltd <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://mirrors.netix.net/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://mirrors.netix.net/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td><a href="ftp://mirrors.netix.net/deepin-cd/" target="_blank" rel="noopener noreferrer">ftp</a></td>
@@ -259,7 +254,7 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td><img src="https://www.deepin.org.cn/wp-content/uploads/2026/10/-e1791869512432.png" alt="logo"> 芬兰</td>
+      <td><img src="https://www.deepin.org/wp-content/uploads/2026/10/-e1791869512432.png" alt="logo"> 芬兰</td>
       <td></td>
       <td></td>
       <td></td>
@@ -294,14 +289,14 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>Alpix</td>
+      <td>Alpix <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://mirror.alpix.eu/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://mirror.alpix.eu/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
       <td></td>
     </tr>
     <tr>
-      <td>FAU Erlangen-Nürnberg</td>
+      <td>FAU Erlangen-Nürnberg <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://ftp.fau.de/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://ftp.fau.de/deepin-cd/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
@@ -315,7 +310,7 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>University of Erlangen-Nürnberg</td>
+      <td>University of Erlangen-Nürnberg <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://ftp.uni-erlangen.de/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td></td>
       <td></td>
@@ -350,13 +345,6 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>RIKEN</td>
-      <td><a href="http://ftp.riken.go.jp/Linux/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
       <td>Tsukuba WIDE Public Mirror service</td>
       <td><a href="http://ftp.tsukuba.wide.ad.jp/Linux/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td></td>
@@ -371,14 +359,7 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>NLUUG</td>
-      <td><a href="http://ftp.nluug.nl/os/Linux/distr/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="ftp://ftp.nluug.nl/pub/os/Linux/distr/deepin-cd/" target="_blank" rel="noopener noreferrer">ftp</a></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Studenten Net Twente</td>
+      <td>Studenten Net Twente <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://ftp.snt.utwente.nl/pub/os/linux/deepin-cd" target="_blank" rel="noopener noreferrer">http</a></td>
       <td></td>
       <td></td>
@@ -448,7 +429,7 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>IP-Connect</td>
+      <td>IP-Connect <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://deepin-cd.ip-connect.vn.ua/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td><a href="https://deepin-cd.ip-connect.vn.ua/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td><a href="ftp://deepin.ip-connect.vn.ua/mirror/deepin/" target="_blank" rel="noopener noreferrer">ftp</a></td>
@@ -476,7 +457,7 @@ dateCreated: 2022-05-08T13:15:59.655Z
       <td></td>
     </tr>
     <tr>
-      <td>Princeton University</td>
+      <td>Princeton University <span style="display:inline-block;margin-left:6px;padding:0 6px;border-radius:9px;background:#e8f7ee;color:#0b8043;font-size:11px;font-weight:700;line-height:1.7;">27</span></td>
       <td><a href="http://mirror.math.princeton.edu/pub/deepin-cd/" target="_blank" rel="noopener noreferrer">http</a></td>
       <td></td>
       <td></td>
@@ -494,7 +475,7 @@ dateCreated: 2022-05-08T13:15:59.655Z
 
 ※备注：
 
-* 本页镜像于 2026-11-04 重新核验，已剔除无法访问、域名失效或不再提供 deepin 镜像的站点。
+* 本页镜像于 2026-12-30 重新核验，已剔除无法访问、域名失效或不再提供 deepin 镜像的站点。
 * 部分镜像站关闭了目录索引（浏览器打开会返回 403），但软件仓库与 ISO 文件仍可正常下载，不影响 apt 使用。
 * 上表镜像均已实测可下载 crimson 发行版的仓库元数据（Release／InRelease），其中若干站点仅提供 InRelease。
 * 「教育网联合镜像站」是调度入口，访问时会自动跳转到教育网内就近的成员镜像（如中山大学、山东大学等）。
