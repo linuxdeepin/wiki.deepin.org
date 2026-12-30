@@ -2,7 +2,7 @@
 title: 软件源
 description: 
 published: true
-date: 2026-11-04T08:46:51.489Z
+date: 2026-12-30T05:53:16.553Z
 tags: 
 editor: markdown
 dateCreated: 2022-05-08T13:15:32.518Z
@@ -18,11 +18,11 @@ dateCreated: 2022-05-08T13:15:32.518Z
 
 [https://community-packages.deepin.com/deepin/](https://community-packages.deepin.com/deepin/)
 
-deepin 25 的系统仓库，源地址格式为 deb [https://community-packages.deepin.com/deepin/beige/](https://community-packages.deepin.com/deepin/beige/) crimson main commercial community。更换方法见 [软件仓库替换教程](./软件仓库替换教程.md)。
+deepin 27 的系统仓库（沿用 crimson 套件，源地址与 deepin 25 相同），源地址格式为 deb [https://community-packages.deepin.com/deepin/beige/](https://community-packages.deepin.com/deepin/beige/) crimson main commercial community。更换方法见 [软件仓库替换教程](./软件仓库替换教程.md)。
 
-## 社区软件仓库（deepin 25）
+## 社区软件仓库（deepin 27）
 
-诚挚感谢以下高校、开源社区和公司为深度操作系统提供镜像服务！下表地址均指向仓库根目录 …/deepin/beige/，已实测可下载 crimson（deepin 25）发行版。
+诚挚感谢以下高校、开源社区和公司为深度操作系统提供镜像服务！下表地址均指向仓库根目录 …/deepin/beige/，已实测可下载 crimson 套件（deepin 25 / 27 共用）发行版。
 
 国内镜像按名称拼音首字母排序，海外镜像按国家/地区名称首字母排序，您可以选择就近的镜像站以获得更快的同步与下载速度。
 
@@ -127,6 +127,13 @@ deepin 25 的系统仓库，源地址格式为 deb [https://community-packages.d
       <td></td>
     </tr>
     <tr>
+      <td>南京工业大学</td>
+      <td><a href="http://mirrors.njtech.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.njtech.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
       <td>南阳理工学院</td>
       <td><a href="https://mirror.nyist.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
@@ -155,9 +162,9 @@ deepin 25 的系统仓库，源地址格式为 deb [https://community-packages.d
       <td></td>
     </tr>
     <tr>
-      <td>上海科技大学</td>
-      <td><a href="https://mirrors.shanghaitech.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
-      <td></td>
+      <td>上海交通大学 (SJTUG)</td>
+      <td><a href="http://mirrors.sjtug.sjtu.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">http</a></td>
+      <td><a href="https://mirrors.sjtug.sjtu.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
       <td></td>
     </tr>
@@ -186,20 +193,6 @@ deepin 25 的系统仓库，源地址格式为 deb [https://community-packages.d
       <td>中山大学</td>
       <td><a href="https://mirror.sysu.edu.cn/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td><img src="https://www.deepin.org.cn/wp-content/uploads/2026/09/australia-e1790671505139.png" alt="logo"> 澳大利亚</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>AARNet</td>
-      <td><a href="http://mirror.aarnet.edu.au/deepin/beige/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="https://mirror.aarnet.edu.au/deepin/beige/" target="_blank" rel="noopener noreferrer">https</a></td>
       <td></td>
       <td></td>
     </tr>
@@ -400,23 +393,9 @@ deepin 25 的系统仓库，源地址格式为 deb [https://community-packages.d
       <td></td>
     </tr>
     <tr>
-      <td>RIKEN</td>
-      <td><a href="http://ftp.riken.go.jp/Linux/deepin/beige/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
       <td><img src="https://www.deepin.org/wp-content/uploads/flag/1473232015Holland.jpg" alt="logo"> 荷兰</td>
       <td></td>
       <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>NLUUG</td>
-      <td><a href="http://ftp.nluug.nl/os/Linux/distr/deepin/beige/" target="_blank" rel="noopener noreferrer">http</a></td>
-      <td><a href="ftp://ftp.nluug.nl/pub/os/Linux/distr/deepin/beige/" target="_blank" rel="noopener noreferrer">ftp</a></td>
       <td></td>
       <td></td>
     </tr>
@@ -542,17 +521,16 @@ deepin 25 的系统仓库，源地址格式为 deb [https://community-packages.d
   </tbody>
 </table>
 
-
 # 如何提供一个镜像源
 
-| 仓库     | 同步命令                                                     | 所需大小   |
-| -------- | ------------------------------------------------------------ | ---------- |
+| 仓库 | 同步命令 | 所需大小 |
+| --- | --- | --- |
 | 软件仓库 | rsync -av --delete-after rsync.deepin.com::deepin/ /var/www/deepin/ | 600GB 以上 |
 | ISO 仓库 | rsync -av --delete-after rsync.deepin.com::releases/ /var/www/deepin-cd/ | 120GB 以上 |
 
 ※备注：
 
-* 本页镜像于 2026-11-04 重新核验，已剔除无法访问、域名失效或不再提供 deepin 镜像的站点。
+* 本页镜像于 2026-12-30 重新核验，已剔除无法访问、域名失效或不再提供 deepin 镜像的站点。
 * 部分镜像站关闭了目录索引（浏览器打开会返回 403），但软件仓库与 ISO 文件仍可正常下载，不影响 apt 使用。
 * 上表镜像均已实测可下载 crimson 发行版的仓库元数据（Release／InRelease），其中若干站点仅提供 InRelease。
 * 「教育网联合镜像站」是调度入口，访问时会自动跳转到教育网内就近的成员镜像（如中山大学、山东大学等）。
